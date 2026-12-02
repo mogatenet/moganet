@@ -17,8 +17,6 @@ MoGaNet consists of three key components:
 - **Deep Supervision**  
   Optimizes the main prediction and three auxiliary decoder outputs during training to support multi-scale segmentation learning. Only the main output is used at inference.
 
-The bottleneck representation is further refined using a global NMaFA path and a parallel local convolutional path.
-
 ## Architecture
 
 <p align="center">
@@ -45,15 +43,6 @@ Organize BraTS MRI data and the five-fold JSON manifest locally, for example:
 TrainingData/
 ├── brats2020_datajson.json
 └── ... patient MRI image and label files ...
-```
-
-## Installation
-
-Use a CUDA-enabled Python environment with a compatible PyTorch and MONAI installation.
-
-```bash
-pip install torch
-pip install -r requirements.txt
 ```
 
 ## Training
