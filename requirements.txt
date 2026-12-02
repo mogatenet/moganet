@@ -1,0 +1,10 @@
+# Install a mutually compatible PyTorch/CUDA build before these dependencies.
+monai
+numpy
+scipy
+scikit-learn
+einops
+ml-collections
+tqdm
+tensorboardX
+nibabel
