@@ -23,9 +23,6 @@ MoGaNet consists of three key components:
   <img src="fig/architecture.png" width="100%" alt="MoGaNet architecture">
 </p>
 
-The architecture uses independent encoders for four MRI modalities. **MASA** integrates bottleneck features using FLAIR-based queries and multimodal keys/values; an **NMaFA global path** and a **TwoConv local path** refine the fused representation. **Modality Gates** recalibrate features at four skip levels, and three auxiliary decoder heads provide **deep supervision** during training.
-
-The model is implemented in `medical/model/nested_former.py`. The Python class is named `NestedFormer` for compatibility with trained checkpoints, while MASA appears as `MSCA` in the implementation.
 
 ## Data Preparation
 
